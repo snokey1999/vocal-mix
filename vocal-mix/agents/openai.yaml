@@ -1,0 +1,4 @@
+interface:
+  display_name: "人声混音与母带 · Vocal Mix"
+  short_description: "先核实模型和所需伴奏，跨宿主按授权接手混音、局部返修、母带与交付质检"
+  default_prompt: "用 $vocal-mix 先核实模型，未确认是 Codex 6.3 及以上时先问我；人声混音缺伴奏时请我提供，只做本次委托并核验成品。"

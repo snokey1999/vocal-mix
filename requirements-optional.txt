@@ -1,0 +1,6 @@
+# Optional offline audio tools; FFmpeg is a separate system executable.
+numpy
+soundfile
+praat-parselmouth
+pyloudnorm
+Pillow

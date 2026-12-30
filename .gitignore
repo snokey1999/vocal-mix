@@ -1,0 +1,25 @@
+# Publish code and documentation only.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/LICENSE
+!/requirements-optional.txt
+!/tools/
+/tools/*
+!/tools/package.py
+!/vocal-mix/
+/vocal-mix/*
+!/vocal-mix/SKILL.md
+!/vocal-mix/LICENSE.txt
+!/vocal-mix/agents/
+/vocal-mix/agents/*
+!/vocal-mix/agents/openai.yaml
+!/vocal-mix/scripts/
+/vocal-mix/scripts/*
+!/vocal-mix/scripts/*.py
+!/vocal-mix/scripts/reaper_mix.lua
+!/vocal-mix/references/
+/vocal-mix/references/*
+!/vocal-mix/references/*.md
+**/__pycache__/
